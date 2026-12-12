@@ -1,0 +1,3 @@
+GITA | KULA family of apps
+Android Flutter starter v1
+Persian-first, offline-first, child-focused.
