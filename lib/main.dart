@@ -396,7 +396,7 @@ class _ParentGatePageState extends State<ParentGatePage> {
       const Text('در نسخه نخست، این بخش نمایشی است. تنظیم زمان استفاده، گزارش پیشرفت و تنظیمات کودک در مرحله بعد تکمیل می‌شود.', textAlign: TextAlign.center, style: TextStyle(height: 1.7, color: navy)),
       const SizedBox(height: 20),
       OutlinedButton(onPressed: () => setState(() => unlocked = false), child: const Text('قفل کردن')),
-    ] : Column(mainAxisAlignment: MainAxisAlignment.center, children: [
+]) : Column(mainAxisAlignment: MainAxisAlignment.center, children: [
       const Text('🔒', style: TextStyle(fontSize: 65)),
       const SizedBox(height: 15),
       const Text('این قسمت برای بزرگ‌ترهاست', style: TextStyle(fontSize: 21, fontWeight: FontWeight.w900, color: navy)),
